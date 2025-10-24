@@ -1,0 +1,1 @@
+[Other page](https://github.com/2D-power/PoorMenKaif/wiki/Other-page)
