@@ -1,1 +1,12 @@
 Welcome to the PoorMenKaif wiki!
+
+RTS в жанре логистического менеджера! О КАК! 
+
+<details>
+  <summary>Сделал нам пару лого, выбирай какой лучше.</summary>
+
+![photo_2025-10-24_22-31-36](https://github.com/user-attachments/assets/3ce66eaf-485c-440d-be28-58b7d38dfd9c)
+![photo_2025-10-25_00-08-42](https://github.com/user-attachments/assets/fad5df0d-675f-4719-8513-ee6da112c35d)
+![photo_2025-10-24_22-43-56](https://github.com/user-attachments/assets/c642b9b7-23cf-4b5e-b376-272e0a27478d)
+
+</details>
