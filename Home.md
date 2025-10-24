@@ -10,3 +10,5 @@ RTS в жанре логистического менеджера! О КАК!
 ![photo_2025-10-24_22-43-56](https://github.com/user-attachments/assets/c642b9b7-23cf-4b5e-b376-272e0a27478d)
 
 </details>
+
+[Table of contents](https://github.com/2D-power/PoorMenKaif/wiki/Table-of-contents)
