@@ -14,3 +14,4 @@ RTS в жанре логистического менеджера! О КАК!
 [Table of contents](https://github.com/2D-power/PoorMenKaif/wiki/Table-of-contents)
 
 Если что не так - пиши, я поправлю.
+
